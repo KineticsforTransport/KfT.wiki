@@ -8,7 +8,7 @@ This page lists some examples of shared-memory related bugs that have been found
 
 ## Multiple species loops
 
-Code with bug
+### Code with bug
 From `charge_exchange.jl` (comments removed for brevity)
 ```julia
 @loop_s is begin
